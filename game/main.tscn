@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://game/main.gd" id="1_game"]
+
+[node name="TubeRush" type="Node"]
+script = ExtResource("1_game")
+
+[node name="World" type="Node3D" parent="."]
+
+[node name="Camera" type="Camera3D" parent="World"]
+current = true
+near = 0.1
+far = 500.0
+
+[node name="Interface" type="CanvasLayer" parent="."]
