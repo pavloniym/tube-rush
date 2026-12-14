@@ -123,7 +123,7 @@ touch build/.gdignore
 ---
 
 <p align="center">
-  <a href="Godot-LICENSE.txt">Godot Engine · MIT</a> &nbsp;·&nbsp;
+  <a href="third_party/godot/LICENSE.txt">Godot Engine · MIT</a> &nbsp;·&nbsp;
   <a href="fonts/Nunito-LICENSE.txt">Nunito · OFL</a> &nbsp;·&nbsp;
   <a href="fonts/RubikOne-LICENSE.txt">Rubik One · OFL</a>
 </p>
